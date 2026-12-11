@@ -1,0 +1,24 @@
+{
+  "name": "tideway",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Durable workflow engine on PostgreSQL: deterministic replay, retries, timers, signals, sagas",
+  "type": "module",
+  "scripts": {
+    "server": "tsx src/server.ts",
+    "demo": "tsx examples/demo.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fastify": "^5.12.9",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
